@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Project Path="Notes.Api/Notes.Api.csproj" />
+  <Project Path="Sandbox.ServiceDefaults/Sandbox.ServiceDefaults.csproj" />
+  <Project Path="Sandbox.Shared/Sandbox.Shared.csproj" />
+  <Project Path="Sandbox/Sandbox.csproj" />
+  <Project Path="Tags.Api/Tags.Api.csproj" />
+</Solution>
